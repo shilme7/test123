@@ -1,3 +1,2 @@
 print('PyCharm')
-print()
-print()
+print('fjjfjfjf')
